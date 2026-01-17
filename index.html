@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic Tac Toe - M & L</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>✨ Tic Tac Toe: M & L ✨</h1>
+
+<div id="player-setup">
+  <h2>Enter Players' Names</h2>
+  <input type="text" id="player1-name" placeholder="Player 1 Name (🍕)">
+  <input type="text" id="player2-name" placeholder="Player 2 Name (🍩)">
+  <button id="start-btn">Start Game</button>
+</div>
+
+<div id="game-container" style="display:none;">
+  <div id="turn-display">
+    Turn: <span id="current-player"></span>
+  </div>
+
+  <div id="game-board"></div>
+
+  <div id="scoreboard">
+    <p>
+      <span id="p1-score">0</span> | 
+      <span id="p2-score">0</span>
+    </p>
+  </div>
+
+  <div id="popup-win">🎉 Winner! 🎉</div>
+
+  <div id="buttons">
+    <button id="restart-btn">Restart</button>
+    <button id="newgame-btn">New Game</button>
+  </div>
+
+  <h2>Leaderboard</h2>
+  <ul id="leaderboard"></ul>
+</div>
+
+<!-- Sounds -->
+<audio id="click-sound" src="https://www.soundjay.com/button/sounds/button-16.mp3"></audio>
+<audio id="win-sound" src="https://www.soundjay.com/misc/sounds/bell-ringing-01.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
